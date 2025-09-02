@@ -1,0 +1,22 @@
+{
+  "name": "Satoshi GB",
+  "symbol": "SatoshiGB",
+  "description": "SatoshiGB - A revolutionary memecoin on Solana",
+  "image": "https://brahim-cherifi.github.io/files/token-logo.png",
+  "attributes": [],
+  "properties": {
+    "files": [
+      {
+        "uri": "https://brahim-cherifi.github.io/files/token-logo.png",
+        "type": "image/png"
+      }
+    ],
+    "category": "image",
+    "creators": [
+      {
+        "address": "A2NSH5NXTpgGKpeUGHkrWXD6cfYH2wBR6t4Eo1qzhDCS",
+        "share": 100
+      }
+    ]
+  }
+}
